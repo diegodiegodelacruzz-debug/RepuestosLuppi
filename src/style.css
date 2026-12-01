@@ -101,3 +101,112 @@ footer small{font-size:10px;color:#bbb}
 .whatsapp-float{font-size:0}
 .service{grid-template-columns:1fr}
 @media(max-width:560px){.service{grid-template-columns:1fr}}
+
+/* Nueva portada y marcas */
+.brands-showcase{
+  width:100%;
+  padding:22px 15px;
+  background:#fff;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+}
+.brands-showcase img{
+  display:block;
+  width:min(100%,1100px);
+  max-height:210px;
+  object-fit:contain;
+}
+.hero-categories{
+  color:#fff;
+  font-size:12px;
+  font-weight:900;
+  line-height:2;
+  letter-spacing:.7px;
+  margin-bottom:18px;
+  padding-left:13px;
+  border-left:4px solid #f28c28;
+}
+.whatsapp-contact{
+  border-top:3px solid #16a65b!important;
+}
+.whatsapp-contact .contact-link{
+  color:#138c4b;
+}
+@media(max-width:560px){
+  .brands-showcase{padding:14px 8px}
+  .brands-showcase img{max-height:155px}
+  .hero-categories{font-size:10px;line-height:1.8}
+}
+
+.brands-showcase{
+  width:100%;
+  padding:0;
+  margin:0;
+  background:#fff;
+  overflow:hidden;
+}
+.brands-showcase img{
+  display:block;
+  width:100%;
+  max-width:none;
+  max-height:none;
+  height:auto;
+  object-fit:contain;
+}
+
+.brands-showcase{
+  width:100%;
+  padding:0;
+  margin:0;
+  overflow:hidden;
+  background:#fff;
+}
+
+.brands-showcase img{
+  display:block;
+  width:112%;
+  max-width:none;
+  height:auto;
+  max-height:none;
+  margin-left:-6%;
+  object-fit:cover;
+}
+
+/* CORRECCION DEFINITIVA DE IMAGENES */
+.logo-cover{
+  width:100%!important;
+  max-width:none!important;
+  padding:0!important;
+  margin:0!important;
+  display:block!important;
+  overflow:hidden;
+}
+.logo-cover img{
+  display:block!important;
+  width:100%!important;
+  max-width:none!important;
+  height:auto!important;
+  max-height:none!important;
+  margin:0!important;
+  object-fit:contain!important;
+}
+
+.brands-showcase{
+  width:100%!important;
+  max-width:none!important;
+  padding:0!important;
+  margin:0!important;
+  overflow:hidden;
+  background:#fff;
+}
+.brands-showcase img{
+  display:block!important;
+  width:100%!important;
+  max-width:100%!important;
+  height:auto!important;
+  max-height:none!important;
+  margin:0!important;
+  object-fit:contain!important;
+  transform:none!important;
+}
