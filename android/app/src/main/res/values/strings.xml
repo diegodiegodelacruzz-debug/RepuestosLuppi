@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">RepuestosLuppi</string>
+    <string name="title_activity_main">RepuestosLuppi</string>
+    <string name="package_name">com.repuestosluppi.app</string>
+    <string name="custom_url_scheme">com.repuestosluppi.app</string>
+</resources>
