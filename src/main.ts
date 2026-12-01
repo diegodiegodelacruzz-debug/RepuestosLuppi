@@ -46,8 +46,16 @@ function render() {
       <a href="#contacto">CONTACTO</a>
     </nav>
 
+    <section class="brands-showcase">
+      <img src="/images/trabajamos.jpg" alt="Trabajamos con las mejores marcas">
+    </section>
+
     <section class="hero" id="inicio">
       <div class="hero-content">
+        <div class="hero-categories">
+          COCINAS · CALEFONES · TERMOTANQUES · ESTUFAS · GAS · ELECTRODOMÉSTICOS
+          <br>LAVARROPAS · SECARROPAS · HELADERAS · FREEZERS · LICUADORAS · PROCESADORAS
+        </div>
         <span class="eyebrow">REPUESTOS · ASESORAMIENTO · SERVICIO TÉCNICO</span>
         <h1>¡QUE NADA DETENGA<br><span>EL FUNCIONAMIENTO</span><br>DE TU HOGAR!</h1>
         <p>Encontrá los repuestos que necesitás para tus electrodomésticos. En REPUESTOS LUPPI te ayudamos a identificar la pieza adecuada para cada equipo.</p>
@@ -72,7 +80,7 @@ function render() {
 
     <section class="benefits">
       <div><b>01</b><h3>ASESORAMIENTO</h3><p>Te orientamos para identificar el repuesto que corresponde a tu electrodoméstico.</p></div>
-      <div><b>02</b><h3>VARIEDAD</h3><p>Repuestos para distintos tipos de equipos del hogar. Consultá por tu modelo.</p></div>
+      <div><b>02</b><h3>VARIEDAD</h3><p>Repuestos para distintos tipos de equipos del hogar. Gran variedad de marcas y modelos. Consultá por tu modelo.</p></div>
       <div><b>03</b><h3>SERVICIO TÉCNICO</h3><p>También contamos con servicio técnico y trabajos garantizados.</p></div>
     </section>
 
@@ -126,7 +134,8 @@ function render() {
       <h2>CONTACTÁ A REPUESTOS LUPPI</h2>
       <div class="contact-grid">
         <div><b>📍 DIRECCIÓN</b><p><a class="contact-link" href="https://www.google.com/maps/search/?api=1&query=Abraham+J.+Luppi+970+Pompeya+CABA+Argentina" target="_blank" rel="noopener">Abraham J. Luppi 970<br>Pompeya, CABA<br>ABRIR EN GOOGLE MAPS ↗</a></p></div>
-        <div><b>☎ TELÉFONOS</b><p><a class="contact-link" href="tel:+541149191930">4919-1930</a><br><a class="contact-link" href="tel:+541149198435">4919-8435</a><br><a class="contact-link" href="tel:+5491157317111">15 5731-7111</a></p></div>
+        <div><b>☎ TELÉFONOS FIJOS</b><p><a class="contact-link" href="tel:+541149191930">4919-1930</a><br><a class="contact-link" href="tel:+541149198435">4919-8435</a></p></div>
+        <div class="whatsapp-contact"><b>WHATSAPP · SOLO MENSAJES</b><p><a class="contact-link" href="https://wa.me/5491157317111" target="_blank" rel="noopener">15 5731-7111<br>ENVIAR MENSAJE ↗</a></p></div>
         <div><b>✉ EMAIL</b><p><a class="contact-link" href="mailto:repuestosluppi@hotmail.com.ar">repuestosluppi@hotmail.com.ar</a></p></div>
         <div><b>◷ HORARIOS</b><p>Lunes a viernes: 9 a 18 h<br>Sábados: 9 a 13 h</p></div>
         <div class="social-card"><b>INSTAGRAM</b><p><a class="social-link" href="https://www.instagram.com/repuestosluppi/" target="_blank" rel="noopener" aria-label="Instagram Repuestos Luppi"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="17.5" cy="6.5" r="1.2" fill="currentColor"/></svg> @repuestosluppi ↗</a></p></div>
