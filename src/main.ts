@@ -80,7 +80,7 @@ function render() {
 
     <section class="benefits">
       <div><b>01</b><h3>ASESORAMIENTO</h3><p>Te orientamos para identificar el repuesto que corresponde a tu electrodoméstico.</p></div>
-      <div><b>02</b><h3>VARIEDAD</h3><p>Repuestos para distintos tipos de equipos del hogar. Gran variedad de marcas y modelos. Consultá por tu modelo.</p></div>
+      <div><b>02</b><h3>VARIEDAD</h3><p>Repuestos para distintos tipos de electrodomésticos del hogar. Gran variedad de marcas y modelos. Consultá por tu modelo.</p></div>
       <div><b>03</b><h3>SERVICIO TÉCNICO</h3><p>También contamos con servicio técnico y trabajos garantizados.</p></div>
     </section>
 
